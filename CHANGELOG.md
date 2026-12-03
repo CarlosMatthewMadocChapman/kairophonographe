@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — realization adapter 0.1.0 (engine remains 0.6.0)
+
+- Pure seeded realization, rhythm/melody, explicit scale/register/influence and quarantine gate.
+- Offline CLI and validated 960 PPQ Standard MIDI File type 0 export, JSON reports and hashes.
+- Two new simulated situations, reproducible MIDI fixtures, automated invariants and independent SMF decoding.
+- French/English guides, experimental rule contract, QA evidence and phase B design note.
+- No changes to canonical mappings, existing public schemas or `/v1/translate`; no release or DAW compatibility certification.
+
 ## 0.6.0 — 2026-10-04
 
 First consolidated public research release.

@@ -48,7 +48,9 @@ rendering prompt / implementation / listening test
 evaluation + learned rule candidate
 ```
 
-The public reference engine stops at a structured **music specification**. It does not claim that weather, geology or animal sound have an inherent musical meaning. The mappings are explicit artistic rules that can be tested, compared, revised and cited.
+The public reference engine stops at a structured **music specification**. An experimental downstream [MIDI realization adapter](docs/integrations/QUICKSTART.en.md) now turns that specification into editable notes without changing the engine. [Guide français](docs/integrations/QUICKSTART.fr.md).
+
+The system does not claim that weather, geology or animal sound have an inherent musical meaning. The mappings are explicit artistic rules that can be tested, compared, revised and cited.
 
 ## Mapping principles
 
@@ -74,6 +76,7 @@ kairophonographe/
 ├── canon/          # machine-readable rules
 ├── schemas/        # JSON Schema contracts
 ├── api/            # reference HTTP API + deterministic engine
+├── realization/    # experimental deterministic phrases + MIDI CLI (0.1.0)
 ├── hardware/       # acquisition architecture and sensor contracts
 ├── examples/       # reproducible, non-governing examples
 ├── evaluation/     # listening protocol and scoring

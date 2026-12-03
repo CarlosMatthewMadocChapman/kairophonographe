@@ -1,0 +1,249 @@
+{
+  "anti_recycling": {
+    "decision": null,
+    "detected_reference_motifs": [],
+    "requires_explicit_reprise": false
+  },
+  "attribution": "Kairophonographe — Carlos Chapman / Radio du Futur",
+  "duration_beats": 16.0,
+  "duration_ticks": 15360,
+  "embedded_tempo_bpm": 79.2,
+  "engine_version": "0.6.0",
+  "events": [
+    {
+      "channel": 1,
+      "duration_beats": 0.41770833333333335,
+      "duration_ticks": 401,
+      "pitch": 48,
+      "start_beat": 0.3,
+      "start_tick": 288,
+      "velocity": 85
+    },
+    {
+      "channel": 1,
+      "duration_beats": 1.5114583333333333,
+      "duration_ticks": 1451,
+      "pitch": 55,
+      "start_beat": 0.7177083333333333,
+      "start_tick": 689,
+      "velocity": 86
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.9927083333333333,
+      "duration_ticks": 953,
+      "pitch": 50,
+      "start_beat": 4.289583333333334,
+      "start_tick": 4118,
+      "velocity": 94
+    },
+    {
+      "channel": 1,
+      "duration_beats": 1.1833333333333333,
+      "duration_ticks": 1136,
+      "pitch": 48,
+      "start_beat": 5.520833333333333,
+      "start_tick": 5300,
+      "velocity": 73
+    },
+    {
+      "channel": 1,
+      "duration_beats": 1.225,
+      "duration_ticks": 1176,
+      "pitch": 48,
+      "start_beat": 6.704166666666667,
+      "start_tick": 6436,
+      "velocity": 88
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.81875,
+      "duration_ticks": 786,
+      "pitch": 48,
+      "start_beat": 8.517708333333333,
+      "start_tick": 8177,
+      "velocity": 67
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.21979166666666666,
+      "duration_ticks": 211,
+      "pitch": 48,
+      "start_beat": 9.4875,
+      "start_tick": 9108,
+      "velocity": 70
+    },
+    {
+      "channel": 1,
+      "duration_beats": 1.6177083333333333,
+      "duration_ticks": 1553,
+      "pitch": 53,
+      "start_beat": 9.707291666666666,
+      "start_tick": 9319,
+      "velocity": 108
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.32083333333333336,
+      "duration_ticks": 308,
+      "pitch": 60,
+      "start_beat": 11.763541666666667,
+      "start_tick": 11293,
+      "velocity": 65
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.26458333333333334,
+      "duration_ticks": 254,
+      "pitch": 48,
+      "start_beat": 12.217708333333333,
+      "start_tick": 11729,
+      "velocity": 103
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.48020833333333335,
+      "duration_ticks": 461,
+      "pitch": 60,
+      "start_beat": 12.482291666666667,
+      "start_tick": 11983,
+      "velocity": 107
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.28854166666666664,
+      "duration_ticks": 277,
+      "pitch": 48,
+      "start_beat": 12.9625,
+      "start_tick": 12444,
+      "velocity": 85
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.8447916666666667,
+      "duration_ticks": 811,
+      "pitch": 48,
+      "start_beat": 13.251041666666667,
+      "start_tick": 12721,
+      "velocity": 105
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.275,
+      "duration_ticks": 264,
+      "pitch": 48,
+      "start_beat": 15.235416666666667,
+      "start_tick": 14626,
+      "velocity": 74
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.4895833333333333,
+      "duration_ticks": 470,
+      "pitch": 60,
+      "start_beat": 15.510416666666666,
+      "start_tick": 14890,
+      "velocity": 67
+    }
+  ],
+  "meter": "4/4",
+  "modulation_suggestions": [
+    {
+      "mapped": false,
+      "target": "space_decay_s",
+      "unit": "seconds",
+      "value": 2.0
+    },
+    {
+      "mapped": false,
+      "target": "stereo_motion",
+      "unit": "normalized",
+      "value": 0.9
+    },
+    {
+      "mapped": false,
+      "target": "spectral_brightness",
+      "unit": "normalized",
+      "value": 0.38
+    }
+  ],
+  "musical_sha256": "d9d828f3d242f9edfcca10af5919e122de4ab84985a76e5d199119e44ad9c959",
+  "options": {
+    "bars": 4,
+    "channel": 1,
+    "influence": 1.0,
+    "meter": "4/4",
+    "mode": "melody",
+    "register_span": 24,
+    "reprise": null,
+    "root_midi": 48,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "seed": 410,
+    "silence": false,
+    "tempo_policy": "suggested",
+    "velocity_range": [
+      48,
+      108
+    ]
+  },
+  "ppq": 960,
+  "provenance": {
+    "place": "simulated",
+    "sound": "simulated",
+    "weather": "simulated"
+  },
+  "realization_version": "0.1.0",
+  "session_id": "simulated-wind-night-forest",
+  "source_summary": {
+    "density": 0.27,
+    "harmonic_gravity": 0.8,
+    "kinetic_regime": "active_weather",
+    "palettes": [
+      "Souffles",
+      "Bois clairs",
+      "Micro-événements"
+    ],
+    "register_bias": "low_with_rare_highs",
+    "seasonal_orchestration": [
+      "reduced_ensemble",
+      "exposed_resonance",
+      "long_air"
+    ],
+    "sound_roles": [
+      "stereo_motion",
+      "breath",
+      "long_pressure_wave",
+      "negative_space",
+      "structural_cut",
+      "rarity"
+    ],
+    "source_preservation_rule": "Keep recognizable timing, contour, density or attack evidence from the situated input.",
+    "space_decay_s": 2.0,
+    "spectral_brightness": 0.38,
+    "stereo_motion": 0.9,
+    "structural_mode": "depth_and_selectivity",
+    "tempo_bpm": 79.2,
+    "timbres": [
+      "hard_low_impact",
+      "bright_edge",
+      "dense_resonance",
+      "dry_tap",
+      "grain",
+      "warm_resonance"
+    ],
+    "vocality": "instrumental"
+  },
+  "suggested_tempo_bpm": 79.2,
+  "warnings": [
+    "Experimental artistic realization, not a physical causal model.",
+    "Descriptive input only: no recorded contour, onset times or attacks available; none reconstructed."
+  ]
+}

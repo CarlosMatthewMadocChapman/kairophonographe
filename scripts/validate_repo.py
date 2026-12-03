@@ -31,7 +31,14 @@ def main() -> None:
 
     if "session.schema.json" in schemas:
         validator = Draft202012Validator(schemas["session.schema.json"], format_checker=FormatChecker())
-        for path in sorted((ROOT / "examples").glob("*/session.json")):
+        for path in sorted((ROOT / "examples").rglob("session.json")):
+            for err in validator.iter_errors(load(path)):
+                p = "/".join(map(str, err.absolute_path))
+                errors.append(f"{path.relative_to(ROOT)}:{p}: {err.message}")
+
+    if "realization.schema.json" in schemas:
+        validator = Draft202012Validator(schemas["realization.schema.json"])
+        for path in sorted((ROOT / "examples/realization/generated").glob("*.json")):
             for err in validator.iter_errors(load(path)):
                 p = "/".join(map(str, err.absolute_path))
                 errors.append(f"{path.relative_to(ROOT)}:{p}: {err.message}")

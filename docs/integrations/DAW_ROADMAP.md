@@ -2,8 +2,34 @@
 
 **Radio du Futur · Carlos Chapman**  
 **Document de conception et mission de développement / Design & implementation brief**  
-Revision 0.1 · 3 December 2026 · proposed, not implemented  
+Revision 0.2 · 3 December 2026 · lot A implemented on feature branch; host/listening validation pending
+
 Reference baseline: public Kairophonographe 0.6.0 (manifest release 2026-10-04)
+
+## Implementation record / Réalisations effectives — 2026-12-03
+
+Mission 1, **lot A**, implemented in the public repository on `feature/ableton-integration`, from baseline `bb963ec9bc55995ab1aced57f246477850c6b9be`. Adapter alpha **0.1.0** is separate from unchanged engine **0.6.0**. This branch is a review candidate, not a new public release or artistic approval. The proposal below remains the long-term brief; this record states what actually exists.
+
+La mission porte uniquement sur le dépôt public : aucun matériau du Lab privé n'a été importé. Le moteur, `canon/`, les schémas publics préexistants, l'API et les anciennes fixtures restent identiques. La branche est destinée à la revue, sans fusion, tag ni publication de release.
+
+Delivered / livré :
+
+- `realization/`: pure `realize(spec_result, options)`, explicit 32-bit seed, rhythm/melody, scale/register, influence, intentional silence, quarantine/reprise guard; validated type-0 MIDI export at 960 PPQ, positive paired notes, full clip End-of-Track, host/suggested tempo policies.
+- `schemas/realization.schema.json`: separately versioned event/report contract, integer ticks plus derived beats, musical SHA-256, effective options, provenance, source summary, warnings and unmapped effect suggestions. Structured coordinates are excluded; arbitrary allowed text is not anonymized.
+- `python -m realization ... --seed N --output clip.mid`: offline CLI, validated session input, MIDI + JSON, actionable errors and overwrite protection. No HTTP route or real-time processing introduced.
+- Two new explicitly simulated situations (`wind-night`, `morning-courtyard`), two committed reproducible MIDI/JSON pairs, checksums and `scripts/realization_demo.py`.
+- [French quickstart](QUICKSTART.fr.md), [English quickstart](QUICKSTART.en.md), [bilingual experimental rules and decisions](REALIZATION_CONTRACT.md), [QA evidence and listening matrix](QA.md), [benchmark](benchmark-windows.json), [dependency notices](THIRD_PARTY.md) and [lot B design note](MAX_FOR_LIVE_NEXT.md).
+- Before: repository validation and 8 existing tests PASS. After: repository validation and **134 tests PASS** on Windows/Python 3.12.10, including independent SMF decoding, canonical output parity, clean/offline install and socket-blocked CLI. Existing Starlette/httpx deprecation warning remains. CI expanded to Windows/Linux, Python 3.11/3.12/3.13; remote results must be checked separately.
+
+Observed differences / écarts constatés :
+
+- Canon declares **eight** regimes, including `organic_dance`; engine 0.6.0 actually emits seven. Adapter covers all eight with a warning for the declared-only regime. No canonical change made.
+- Current engine returns no captured onsets or contours, nor explicit Music ADN gesture fields. MIDI models density, weighted temporal behavior and register; labels/roles/instrumentation remain suggestions. No recorded contour, voice, source attack or acoustic trace is claimed preserved.
+- Canonical quarantine is substring-based; it is not an automatic proof of six renewed dimensions. Explicit reprise is required when flagged, and recorded without erasing motifs.
+
+Limits / limites : monophonic experimental phrases, 4/4 only, 1..64 bars, no synthesis, WAV analysis, automatic effects, transport scheduler, `.amxd` or plug-in. Host import, synth/Drum Rack listening, macOS and artistic evaluation are **NOT RUN**. CLI benchmark medians ~6–9 ms for four bars on the recorded Windows environment; no real-time guarantee. Filesystem writes are validated first but the pair is not an atomic transaction.
+
+Next / suite : test the two MIDI clips and seed variations with a musician in Live 12, record exact OS/edition/build/instruments and existing listening-protocol feedback, then approve/revise the realization contract. Only after that, start lot B from the official Max MIDI Generator template with offline JSON import, explicit Apply and Undo/selection/loop/save tests. Lot C remains the separate transport/automation-capable track MIDI Effect. No fake `.amxd` and no premature multi-host claim.
 
 Repository: https://github.com/CarlosMatthewMadocChapman/kairophonographe  
 Proposed repository location: `docs/integrations/DAW_ROADMAP.md`  
