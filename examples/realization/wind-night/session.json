@@ -1,0 +1,17 @@
+{
+  "session_id": "simulated-wind-night-forest",
+  "engine_version": "0.6.0",
+  "timestamp_local": "2026-11-18T23:10:00+01:00",
+  "location": {"name": "Imagined forest clearing", "public_precision": "withheld"},
+  "input": {
+    "weather": {"temperature_c": 3, "humidity_pct": 81, "pressure_hpa": 993, "wind_speed_kmh": 34, "wind_gust_kmh": 51, "cloud_cover_pct": 94, "precipitation_mm_h": 0, "pressure_trend": "falling"},
+    "place": {"type": "forest", "materials": ["wood"], "geology": ["granite"], "visual_forces": ["branch_flexion", "intermittent_darkness"]},
+    "sound": {"families": ["wind", "silence"], "event_density": 0.32, "periodicity": 0.08, "dynamic_variability": 0.71},
+    "time": {"local_hour": 23, "solar_elevation_deg": null},
+    "season": "winter",
+    "vocality_allowed": false
+  },
+  "provenance": {"weather": "simulated", "sound": "simulated", "place": "simulated"},
+  "intent": "Simulated study: elastic gust phrases, low selective register, breathing spaces. No recording or measured contour.",
+  "avoid": ["genre preset", "literal imitation of trees"]
+}

@@ -1,0 +1,4 @@
+# Keep committed realization fixture hashes valid on every checkout.
+examples/realization/generated/*.json text eol=lf
+examples/realization/generated/SHA256SUMS text eol=lf
+*.mid binary

@@ -1,0 +1,17 @@
+{
+  "session_id": "simulated-morning-inhabited-courtyard",
+  "engine_version": "0.6.0",
+  "timestamp_local": "2026-05-21T06:35:00+02:00",
+  "location": {"name": "Imagined inhabited courtyard", "public_precision": "withheld"},
+  "input": {
+    "weather": {"temperature_c": 16, "humidity_pct": 53, "pressure_hpa": null, "wind_speed_kmh": 3, "cloud_cover_pct": 36, "precipitation_mm_h": 0},
+    "place": {"type": "domestic", "materials": ["clay", "wood"], "geology": [], "visual_forces": ["opening_doors", "rising_light", "small_distances"]},
+    "sound": {"families": ["voices", "birds"], "event_density": 0.49, "periodicity": 0.37, "dynamic_variability": 0.56},
+    "time": {"local_hour": 6},
+    "season": "spring",
+    "vocality_allowed": false
+  },
+  "provenance": {"weather": "simulated", "sound": "simulated", "place": "simulated"},
+  "intent": "Simulated study: interleaved social accents and gradual emergence; musician chooses the percussion. No identifiable speech.",
+  "avoid": ["national style", "four-on-the-floor default"]
+}

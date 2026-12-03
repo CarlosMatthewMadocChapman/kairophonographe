@@ -1,0 +1,397 @@
+{
+  "anti_recycling": {
+    "decision": null,
+    "detected_reference_motifs": [],
+    "requires_explicit_reprise": false
+  },
+  "attribution": "Kairophonographe — Carlos Chapman / Radio du Futur",
+  "duration_beats": 16.0,
+  "duration_ticks": 15360,
+  "embedded_tempo_bpm": 83.9,
+  "engine_version": "0.6.0",
+  "events": [
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 0.0,
+      "start_tick": 0,
+      "velocity": 94
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 1.0114583333333333,
+      "start_tick": 971,
+      "velocity": 93
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 1.2583333333333333,
+      "start_tick": 1208,
+      "velocity": 74
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 2.2916666666666665,
+      "start_tick": 2200,
+      "velocity": 71
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 2.5166666666666666,
+      "start_tick": 2416,
+      "velocity": 103
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 2.980208333333333,
+      "start_tick": 2861,
+      "velocity": 67
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 4.032291666666667,
+      "start_tick": 3871,
+      "velocity": 95
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 4.790625,
+      "start_tick": 4599,
+      "velocity": 81
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 6.016666666666667,
+      "start_tick": 5776,
+      "velocity": 74
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 6.209375,
+      "start_tick": 5961,
+      "velocity": 102
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 6.476041666666666,
+      "start_tick": 6217,
+      "velocity": 66
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 7.039583333333334,
+      "start_tick": 6758,
+      "velocity": 70
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 7.469791666666667,
+      "start_tick": 7171,
+      "velocity": 104
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 7.766666666666667,
+      "start_tick": 7456,
+      "velocity": 76
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 7.971875,
+      "start_tick": 7653,
+      "velocity": 76
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 8.734375,
+      "start_tick": 8385,
+      "velocity": 83
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 9.282291666666667,
+      "start_tick": 8911,
+      "velocity": 71
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 9.470833333333333,
+      "start_tick": 9092,
+      "velocity": 76
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 10.026041666666666,
+      "start_tick": 9625,
+      "velocity": 74
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 10.217708333333333,
+      "start_tick": 9809,
+      "velocity": 72
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 10.966666666666667,
+      "start_tick": 10528,
+      "velocity": 102
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 11.776041666666666,
+      "start_tick": 11305,
+      "velocity": 65
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 11.991666666666667,
+      "start_tick": 11512,
+      "velocity": 100
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 12.7625,
+      "start_tick": 12252,
+      "velocity": 82
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 13.272916666666667,
+      "start_tick": 12742,
+      "velocity": 92
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 13.544791666666667,
+      "start_tick": 13003,
+      "velocity": 104
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 13.957291666666666,
+      "start_tick": 13399,
+      "velocity": 79
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 14.228125,
+      "start_tick": 13659,
+      "velocity": 107
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 14.504166666666666,
+      "start_tick": 13924,
+      "velocity": 63
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 14.990625,
+      "start_tick": 14391,
+      "velocity": 97
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 15.475,
+      "start_tick": 14856,
+      "velocity": 94
+    },
+    {
+      "channel": 1,
+      "duration_beats": 0.125,
+      "duration_ticks": 120,
+      "pitch": 36,
+      "start_beat": 15.709375,
+      "start_tick": 15081,
+      "velocity": 78
+    }
+  ],
+  "meter": "4/4",
+  "modulation_suggestions": [
+    {
+      "mapped": false,
+      "target": "space_decay_s",
+      "unit": "seconds",
+      "value": 1.2
+    },
+    {
+      "mapped": false,
+      "target": "stereo_motion",
+      "unit": "normalized",
+      "value": 0.1
+    },
+    {
+      "mapped": false,
+      "target": "spectral_brightness",
+      "unit": "normalized",
+      "value": 0.6
+    }
+  ],
+  "musical_sha256": "4478e29d037e0b54881227e6db8ff5fa52cf23456e82b3cb63157ded1971c25a",
+  "options": {
+    "bars": 4,
+    "channel": 1,
+    "influence": 1.0,
+    "meter": "4/4",
+    "mode": "rhythm",
+    "register_span": 24,
+    "reprise": null,
+    "root_midi": 36,
+    "scale": [
+      0
+    ],
+    "seed": 411,
+    "silence": false,
+    "tempo_policy": "suggested",
+    "velocity_range": [
+      48,
+      108
+    ]
+  },
+  "ppq": 960,
+  "provenance": {
+    "place": "simulated",
+    "sound": "simulated",
+    "weather": "simulated"
+  },
+  "realization_version": "0.1.0",
+  "session_id": "simulated-morning-inhabited-courtyard",
+  "source_summary": {
+    "density": 0.59,
+    "harmonic_gravity": null,
+    "kinetic_regime": "social_polyrhythmic",
+    "palettes": [
+      "Textures de papier",
+      "Bois clairs",
+      "Rareté silencieuse"
+    ],
+    "register_bias": "opening_upward",
+    "seasonal_orchestration": [
+      "distributed_micro_events",
+      "responsive_layers",
+      "light_counterpoint"
+    ],
+    "sound_roles": [
+      "social_density",
+      "phrase_length",
+      "counterpoint",
+      "punctuation",
+      "contour_seed",
+      "call_response"
+    ],
+    "source_preservation_rule": "Keep recognizable timing, contour, density or attack evidence from the situated input.",
+    "space_decay_s": 1.2,
+    "spectral_brightness": 0.6,
+    "stereo_motion": 0.1,
+    "structural_mode": "emergence",
+    "tempo_bpm": 83.9,
+    "timbres": [
+      "rounded_hollow_knock",
+      "skinlike_damping",
+      "earthy_low_mid",
+      "dry_tap",
+      "grain",
+      "warm_resonance"
+    ],
+    "vocality": "instrumental"
+  },
+  "suggested_tempo_bpm": 83.9,
+  "warnings": [
+    "Experimental artistic realization, not a physical causal model.",
+    "Descriptive input only: no recorded contour, onset times or attacks available; none reconstructed.",
+    "Missing/null controls remain unknown; harmonic gravity uses neutral selection."
+  ]
+}

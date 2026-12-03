@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "realization.schema.json",
+  "title": "Kairophonographe experimental realization 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["realization_version", "engine_version", "session_id", "ppq", "meter", "options", "suggested_tempo_bpm", "embedded_tempo_bpm", "duration_ticks", "duration_beats", "events", "modulation_suggestions", "provenance", "anti_recycling", "source_summary", "warnings", "attribution", "musical_sha256"],
+  "properties": {
+    "realization_version": {"const": "0.1.0"},
+    "engine_version": {"const": "0.6.0"},
+    "session_id": {"type": "string", "minLength": 1},
+    "ppq": {"const": 960},
+    "meter": {"const": "4/4"},
+    "musical_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "suggested_tempo_bpm": {"type": "number", "minimum": 20, "maximum": 300},
+    "embedded_tempo_bpm": {"type": ["number", "null"], "minimum": 20, "maximum": 300},
+    "duration_ticks": {"type": "integer", "minimum": 3840, "maximum": 245760},
+    "duration_beats": {"type": "number", "minimum": 4, "maximum": 256},
+    "options": {
+      "type": "object", "additionalProperties": false,
+      "required": ["seed", "bars", "meter", "mode", "root_midi", "scale", "register_span", "influence", "channel", "tempo_policy", "velocity_range", "silence", "reprise"],
+      "properties": {
+        "seed": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+        "bars": {"type": "integer", "minimum": 1, "maximum": 64},
+        "meter": {"const": "4/4"},
+        "mode": {"enum": ["rhythm", "melody"]},
+        "root_midi": {"$ref": "#/$defs/pitch"},
+        "scale": {"type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "contains": {"const": 0}, "items": {"type": "integer", "minimum": 0, "maximum": 11}},
+        "register_span": {"type": "integer", "minimum": 0, "maximum": 48},
+        "influence": {"type": "number", "minimum": 0, "maximum": 1},
+        "channel": {"$ref": "#/$defs/channel"},
+        "tempo_policy": {"enum": ["host", "suggested"]},
+        "velocity_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/velocity"}},
+        "silence": {"type": "boolean"},
+        "reprise": {"$ref": "#/$defs/reprise"}
+      }
+    },
+    "events": {
+      "type": "array", "maxItems": 1024,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["start_tick", "duration_ticks", "start_beat", "duration_beats", "pitch", "velocity", "channel"],
+        "properties": {
+          "start_tick": {"type": "integer", "minimum": 0, "maximum": 245759},
+          "duration_ticks": {"type": "integer", "minimum": 1, "maximum": 245760},
+          "start_beat": {"type": "number", "minimum": 0, "exclusiveMaximum": 256},
+          "duration_beats": {"type": "number", "exclusiveMinimum": 0, "maximum": 256},
+          "pitch": {"$ref": "#/$defs/pitch"},
+          "velocity": {"$ref": "#/$defs/velocity"},
+          "channel": {"$ref": "#/$defs/channel"}
+        }
+      }
+    },
+    "modulation_suggestions": {
+      "type": "array", "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["target", "value", "unit", "mapped"],
+        "properties": {
+          "target": {"enum": ["space_decay_s", "stereo_motion", "spectral_brightness"]},
+          "value": {"type": "number", "minimum": 0, "maximum": 60},
+          "unit": {"enum": ["seconds", "normalized"]},
+          "mapped": {"const": false}
+        }
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["weather", "sound", "place"],
+      "properties": {
+        "weather": {"enum": ["measured", "api", "observed", "estimated", "simulated", "user_provided"]},
+        "sound": {"enum": ["recording", "live_stream", "observed", "described", "simulated"]},
+        "place": {"enum": ["observed", "image", "map", "described", "simulated"]}
+      }
+    },
+    "anti_recycling": {
+      "type": "object", "additionalProperties": false,
+      "required": ["detected_reference_motifs", "requires_explicit_reprise", "decision"],
+      "properties": {
+        "detected_reference_motifs": {"$ref": "#/$defs/strings"},
+        "requires_explicit_reprise": {"type": "boolean"},
+        "decision": {"$ref": "#/$defs/reprise"}
+      }
+    },
+    "source_summary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["tempo_bpm", "density", "kinetic_regime", "structural_mode", "register_bias"],
+      "properties": {
+        "tempo_bpm": {"type": "number", "minimum": 20, "maximum": 300},
+        "density": {"type": "number", "minimum": 0, "maximum": 1},
+        "kinetic_regime": {"enum": ["active_weather", "living_mechanical", "walking_ostinato", "montage_rupture", "contemplative_breathed", "place_song", "social_polyrhythmic", "organic_dance"]},
+        "structural_mode": {"type": "string"}, "register_bias": {"type": "string"},
+        "seasonal_orchestration": {"$ref": "#/$defs/strings"},
+        "palettes": {"$ref": "#/$defs/strings"}, "timbres": {"$ref": "#/$defs/strings"}, "sound_roles": {"$ref": "#/$defs/strings"},
+        "vocality": {"type": "string"}, "source_preservation_rule": {"type": "string"},
+        "space_decay_s": {"type": ["number", "null"], "minimum": 0, "maximum": 60},
+        "stereo_motion": {"$ref": "#/$defs/nullableUnit"},
+        "spectral_brightness": {"$ref": "#/$defs/nullableUnit"},
+        "harmonic_gravity": {"$ref": "#/$defs/nullableUnit"}
+      }
+    },
+    "warnings": {"$ref": "#/$defs/strings"},
+    "attribution": {"const": "Kairophonographe — Carlos Chapman / Radio du Futur"}
+  },
+  "$defs": {
+    "pitch": {"type": "integer", "minimum": 0, "maximum": 127},
+    "channel": {"type": "integer", "minimum": 1, "maximum": 16},
+    "velocity": {"type": "integer", "minimum": 1, "maximum": 127},
+    "strings": {"type": "array", "items": {"type": "string"}},
+    "nullableUnit": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "reprise": {"enum": [null, "explicit_reprise", "correction", "comparison", "requested_variation", "regression_test"]}
+  }
+}
